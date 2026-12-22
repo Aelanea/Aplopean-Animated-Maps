@@ -1,0 +1,25 @@
+{
+  "id": "aplopean-animated-maps",
+  "title": "Aplopean Animated Maps",
+  "description": "<p>Makes tiles scroll endlessly.</p>",
+  "version": "1.2.1",
+  "compatibility": {
+    "minimum": "14.367",
+    "verified": "14.371"
+  },
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "authors": [
+    {
+      "name": "Aelanea",
+      "url": "https://github.com/Aelanea",
+      "flags": {}
+    }
+  ],
+  "url": "https://github.com/Aelanea/Aplopean-Animated-Maps",
+  "readme": "https://github.com/Aelanea/Aplopean-Animated-Maps/blob/main/README.md",
+  "manifest": "https://github.com/Aelanea/Aplopean-Animated-Maps/releases/download/1.2.1/module.json",
+  "download": "https://github.com/Aelanea/Aplopean-Animated-Maps/releases/download/1.2.1/module.zip",
+  "flags": {}
+}
